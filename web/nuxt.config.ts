@@ -23,6 +23,9 @@ export default defineNuxtConfig({
       // point of client-side verification is that the beacon does not reach
       // you via the party whose draw you are checking.
       drandBase: 'https://api.drand.sh',
+      // Google Analytics (app/plugins/analytics.client.ts): production builds
+      // only. Not a secret — it is in every page. NUXT_PUBLIC_GA_ID= turns it off.
+      gaId: 'G-ZVSEBL4YZF',
     },
   },
 
